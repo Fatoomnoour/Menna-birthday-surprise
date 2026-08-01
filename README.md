@@ -1,39 +1,39 @@
-# Menna's 23rd Birthday Surprise 🎂
+<div align="center">
 
-موقع عيد ميلاد تفاعلي لمنّة: هدية، عدّ تنازلي، صوت احتفال، بالونات، كونفيتي، صور وذكريات، شموع ورسالة أخيرة.
+# 🎂 Menna's 23rd Birthday Surprise
 
-## 1) ضعي الصور
+### Interactive Birthday Celebration Website
 
-افتحي مجلد `public/images` وضعي الصور بالأسماء الموجودة في ملف `README.txt` داخله.
+موقع تفاعلي صُمم خصيصًا لمفاجأة **منّة في عيد ميلادها الـ23**، ويحوّل التهنئة التقليدية إلى تجربة رقمية مليئة بالحركة والموسيقى والذكريات. 💗✨
 
-## 2) ارفعي المشروع على GitHub
+</div>
 
-افتحي Terminal داخل مجلد المشروع، ثم نفّذي:
+## 💡 فكرة المشروع
 
-```bash
-git init
-git add .
-git commit -m "Menna birthday surprise"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-git push -u origin main
-```
+عند فتح الموقع تبدأ منّة بفتح هدية افتراضية، ثم يظهر عدّ تنازلي ينتهي باحتفال كامل. تتساقط البالونات والكونفيتي، وتظهر صورتها الحالية وصور طفولتها في رحلة ذكريات، ثم تطفئ شموع التورتة وتفتح الرسالة الأخيرة:
 
-استبدلي `YOUR-USERNAME` باسم حسابك و`YOUR-REPOSITORY` باسم الريبو.
+> **«لكِ في قلبي حبٌّ فوق الحب»**
 
-## 3) فعّلي GitHub Pages مرة واحدة
+## ✨ التجربة داخل الموقع
 
-من صفحة الريبو: `Settings` → `Pages` → عند `Source` اختاري **GitHub Actions**.
+- 🎁 هدية تفاعلية لبدء المفاجأة.
+- ⏳ عدّ تنازلي قبل لحظة الاحتفال.
+- 🎵 موسيقى عيد ميلاد ومؤثرات احتفالية.
+- 🎈 بالونات وكونفيتي ولمعات متحركة.
+- 📸 عرض لصورة منّة في عمر 23 وصور طفولتها.
+- ⭐ نجوم وبطاقات ذكريات قابلة للتفاعل.
+- 🎂 تورتة وشموع يمكن إطفاؤها.
+- 💌 رسالة ختامية تظهر بطريقة مميزة.
+- 📱 تصميم متجاوب يعمل على الهاتف والكمبيوتر.
 
-بعد اكتمال الـAction سيصبح الرابط:
+## 🛠️ التقنيات المستخدمة
 
-`https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/`
+`Next.js` · `React` · `TypeScript` · `CSS Animations`
 
-## تشغيله على جهازك (اختياري)
+---
 
-```bash
-npm install
-npm run dev
-```
+<div align="center">
 
-ثم افتحي `http://localhost:3000`.
+Made with love for Menna's 23rd birthday 💕
+
+</div>
