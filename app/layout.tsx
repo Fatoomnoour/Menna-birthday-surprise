@@ -13,8 +13,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Starter Project",
-  description: "A clean starting point for building your site.",
+  title: "Happy 23rd Birthday Menna 🎂",
+  description: "مفاجأة عيد ميلاد منّة الـ23 💗 افتحي الهدية ✨",
+  openGraph: {
+    title: "Happy 23rd Birthday Menna 🎂",
+    description: "مفاجأة عيد ميلاد منّة الـ23 💗 افتحي الهدية ✨",
+    type: "website",
+  },
   other: {
     "codex-preview": "development",
   },
